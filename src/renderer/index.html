@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Clippa</title>
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; media-src 'self' clippa-media: blob:; img-src 'self' data: blob: clippa-media:; style-src 'self' 'unsafe-inline'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' ws: http://localhost:* clippa-media:; worker-src 'self' blob:" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+  </head>
+  <body class="bg-neutral-950 text-neutral-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="./main.tsx"></script>
+  </body>
+</html>
